@@ -3,294 +3,72 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>המניאקית</title>
-<meta name="claude:search" content="עמוד נחיתה בעברית לשירות קריאייטיב אנונימי בשם המניאקית. קוראים איך זה עובד, מה התוצרים, שאלות ותשובות, ושולחים בריף בטופס. נראה כמו פוסטר רחוב אדום ושחור עם מסכת פנים לבנה שמישהו קשקש עליה שפם בטוש. Hebrew landing page, creative freelancer site, one-page website.">
-<meta name="description" content="שלום. אני המניאקית ואני עושה את הקריאייטיב הכי טוב שראיתם.">
-<meta property="og:title" content="המניאקית">
-<meta property="og:description" content="שלום. אני המניאקית ואני עושה את הקריאייטיב הכי טוב שראיתם.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ff4127'/%3E%3Cpath d='M32 5c17 0 24 10 24 24S42 60 32 60 8 43 8 29 15 5 32 5z' fill='%23fff'/%3E%3Cpath d='M15 27q8-8 14 1-8 4-14-1zM49 27q-8-8-14 1 8 4 14-1z'/%3E%3Cpath d='M32 43c-7-5-12 4-19-5M32 43c7-5 12 4 19-5M32 51v6' fill='none' stroke='%23000' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<title>האנטיפתית</title>
+<meta name="claude:search" content="עמוד נחיתה בעברית לשירות קריאייטיב אנונימי בשם האנטיפתית. קוראים איך זה עובד, מה התוצרים ושאלות ותשובות, ושולחים בריף בטופס. נראה כמו חופשה בבריכה: מסכה עם שפם, חלוק ומזרן צהוב, והגלילה צוללת מפני המים עד הקרקעית. Hebrew landing page, creative freelancer site, animated pool website.">
+<meta name="description" content="שלום. אני האנטיפתית ואני עושה את הקריאייטיב הכי טוב שראיתם.">
+<meta property="og:title" content="האנטיפתית">
+<meta property="og:description" content="שלום. אני האנטיפתית ואני עושה את הקריאייטיב הכי טוב שראיתם.">
+<meta name="theme-color" content="#2a9aa5">
+<link rel="icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karantina:wght@400;700&family=Assistant:wght@400;600;700&family=Gveret+Levin&display=swap">
-<style>
-:root{--red:#ff4127;--pink:#ffc1da;--ink:#17080c;--paper:#fff;--big:Karantina,"Arial Narrow",Arial,sans-serif;--pen:"Gveret Levin",cursive}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--red);color:var(--ink);color-scheme:light;font:400 18px/1.55 Assistant,Arial,sans-serif;overflow-x:clip}
-h1,h2,h3,p,ul,ol,dl,dd,fieldset{margin:0;padding:0;border:0}
-ul,ol{list-style:none}
-h1,h2,h3{font-family:var(--big);font-weight:700;line-height:.95;text-wrap:balance}
-h2{font-size:clamp(56px,8vw,104px);margin-bottom:clamp(24px,4vw,52px)}
-a{color:inherit}
-:focus-visible{outline:4px solid var(--ink);outline-offset:4px;box-shadow:0 0 0 4px #fff}
-section,footer,header{padding:clamp(56px,8vw,112px) max(5vw,20px)}
-.in{max-width:1240px;margin-inline:auto}
-.btn{display:inline-block;background:var(--ink);color:#fff;font:700 clamp(28px,3vw,36px)/1 var(--big);padding:16px 30px 14px;border:0;text-decoration:none;cursor:pointer;transition:transform .15s}
-.btn:hover{transform:rotate(-2deg) scale(1.04)}
-.skip{position:absolute;inset-inline-start:-999px}.skip:focus{inset-inline-start:16px;top:16px;z-index:9;background:#fff;padding:12px}
-
-/* פתיחה */
-header{padding-block:0;position:relative;overflow:clip;background:var(--red)}
-nav{display:flex;align-items:center;gap:8px 28px;padding-block:18px;font-weight:700;position:relative;z-index:4}
-nav b{font:700 40px/1 var(--big);margin-inline-end:auto}
-nav a{text-underline-offset:5px;text-decoration:none;padding-block:10px}nav a:hover{text-decoration:underline;text-decoration-thickness:3px}
-.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(16px,4vw,64px);align-items:center;min-height:min(calc(100vh - 80px),860px);padding-block:8px 56px}
-h1{font-size:clamp(62px,9.2vw,142px);line-height:.86;margin-bottom:clamp(24px,3vw,40px)}
-.stage{position:relative;top:18px;width:100%;max-width:500px;aspect-ratio:600/760;margin-inline:auto;padding:0;border:0;background:none;cursor:grab;display:block;-webkit-tap-highlight-color:transparent}
-.m{position:absolute;inset:0;width:100%;height:100%;overflow:visible;transition:transform .5s cubic-bezier(.3,1.4,.5,1)}
-.m[data-z="0"]{z-index:3;transform:rotate(-5deg)}
-.m[data-z="1"]{z-index:2;transform:rotate(4deg) translate(2%,-1%)}
-.m[data-z="2"]{z-index:1;transform:rotate(12deg) translate(4%,-1%)}
-.stage:hover .m[data-z="0"]{transform:rotate(-9deg) translateY(-2%)}
-.m:not([data-z="0"]) .pen{visibility:hidden}
-.m.off,.stage:hover .m.off{z-index:4;transform:translate(-30%,150%) rotate(-75deg);transition:transform .6s cubic-bezier(.5,-.3,.9,.6)}
-.pen path{fill:none;stroke:var(--ink);stroke-width:15;stroke-linecap:round;stroke-linejoin:round}
-@media(prefers-reduced-motion:no-preference){
-.draw .pen path{stroke-dasharray:1 2;animation:draw .5s calc(.35s + var(--i)*.22s) both linear}
-@keyframes draw{from{stroke-dashoffset:1.02;opacity:0}1%{opacity:1}to{stroke-dashoffset:0;opacity:1}}}
-
-/* מי */
-.who{background:var(--ink);color:#fff}
-.who p{font:700 clamp(42px,6.6vw,96px)/1.02 var(--big);text-wrap:balance}
-.who em{font-style:normal;color:var(--red);display:block}
-
-/* איך */
-.how{background:var(--pink)}
-.how ol{display:grid;gap:clamp(20px,3vw,36px)}
-.how li{display:flex;align-items:center;gap:clamp(14px,2vw,28px);width:min(100%,800px);font-size:clamp(20px,2.1vw,27px);line-height:1.4}
-.how li b{flex:none;font:700 clamp(68px,10vw,132px)/.8 var(--big);width:1.35em}
-.how li:nth-child(even){margin-inline-start:auto}
-.how li:nth-child(even) b{background:var(--ink);color:var(--pink);padding:.1em .12em .04em;width:auto;transform:rotate(-3deg)}
-
-/* תוצרים */
-.what{background:#fff}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
-.cards li.p{display:flex;flex-direction:column;padding:clamp(22px,3vw,40px);min-height:480px}
-.p svg{width:100%;height:170px;margin-bottom:28px;overflow:visible}
-.p h3{font-size:clamp(44px,5vw,68px);margin-bottom:16px}
-.p ul{display:grid;gap:4px;margin-bottom:28px;font-size:19px;line-height:1.45}
-.p ul li{padding-inline-start:22px;position:relative}
-.p ul li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:11px;height:5px;background:currentColor}
-.p .btn{margin-top:auto;align-self:flex-start;font-size:28px}
-.c0{background:var(--red)}.c1{background:var(--ink);color:#fff}.c1 .btn{background:#fff;color:var(--ink)}.c2{background:var(--pink)}
-.c3{box-shadow:inset 0 0 0 6px var(--ink)}
-
-/* תיק */
-.work{background:var(--red);overflow:clip}
-.sheets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,3vw,44px);position:relative}
-.sheets svg{background:#fff;width:100%;aspect-ratio:3/4;transform:rotate(var(--r));box-shadow:10px 12px 0 #c92813}
-.sheets p{position:absolute;inset:0;display:grid;place-items:end center;padding-bottom:3%;font:clamp(34px,8.4vw,112px)/1 var(--pen);transform:rotate(-4deg);white-space:nowrap;pointer-events:none}
-.sheets p span{background:var(--ink);color:#fff;padding:.02em .3em .12em}
-
-/* טופס */
-.brief{background:var(--ink);color:#fff}
-.brief :focus-visible{outline-color:var(--red)}
-.brief .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,80px);align-items:start}
-.brief h2{font-size:clamp(80px,12vw,176px);line-height:.8;margin:0}
-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px}
-.w{grid-column:1/-1}
-label,legend{font-weight:700;display:block;padding:0;margin-bottom:8px}
-input[type=text],input[type=email],textarea{width:100%;font:400 19px/1.45 Assistant,Arial,sans-serif;background:#fff;color:var(--ink);border:0;border-radius:0;padding:13px 16px;min-height:52px}
-textarea{min-height:190px;resize:vertical;display:block}
-.chips{display:flex;flex-wrap:wrap;gap:10px}
-.chips label{margin:0;position:relative;cursor:pointer}
-.chips input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}
-.chips span{display:block;padding:10px 16px;box-shadow:inset 0 0 0 2px #fff;font-weight:600}
-.chips input:checked+span{background:var(--pink);color:var(--ink);box-shadow:none}
-.chips input:focus-visible+span{outline:4px solid var(--red);outline-offset:3px}
-form .btn{background:var(--red);color:var(--ink);font-size:44px;padding:18px 40px 14px;justify-self:start}
-#msg{font-weight:700;color:var(--pink)}#msg:empty{display:none}
-
-/* שאלות */
-.faq{background:#fff}
-.faq dl>div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:8px clamp(24px,5vw,80px);padding-block:clamp(20px,2.4vw,32px);border-top:4px solid var(--ink);align-items:baseline}
-.faq dt{font:700 clamp(34px,3.7vw,50px)/1 var(--big);text-wrap:balance}
-.faq dd{font-size:clamp(18px,1.6vw,21px);max-width:62ch}
-.faq dd a{font-weight:700;text-decoration-thickness:3px;text-underline-offset:4px;background:var(--pink)}
-
-footer{background:var(--red);padding-block:0;overflow:clip}
-footer .in{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px 28px;position:relative;min-height:300px;padding-block:40px 28px}
-footer strong{font:700 clamp(80px,13vw,190px)/.75 var(--big);width:100%;position:relative;z-index:2}
-footer button.l{font:700 17px Assistant,Arial,sans-serif;background:none;border:0;padding:12px 0;color:inherit;text-decoration:underline;text-underline-offset:5px;cursor:pointer;position:relative;z-index:2}
-.peek{position:absolute;inset-inline-end:0;top:60px;width:min(42vw,400px);overflow:visible}
-dialog{border:0;padding:clamp(24px,4vw,48px);width:min(680px,calc(100vw - 32px));max-height:86vh;background:#fff;color:var(--ink)}
-dialog::backdrop{background:#17080cd9}
-dialog h2{font-size:60px;margin-bottom:16px}dialog p{margin-bottom:14px}
-dialog mark{background:var(--pink);color:inherit}
-dialog .btn{font-size:28px}
-
-@media(max-width:860px){
-nav a{display:none}nav a.go{display:block;text-decoration:underline;text-underline-offset:5px}
-.hero{grid-template-columns:minmax(0,1fr);min-height:0;padding-block:0 48px;gap:24px;justify-items:start}
-.stage{order:-1;width:min(72vw,46vh,420px);margin-top:14px;top:0}
-h1{font-size:clamp(60px,17vw,120px)}
-.brief .in{grid-template-columns:minmax(0,1fr)}
-}
-@media(max-width:640px){
-.cards,.faq dl>div,form{grid-template-columns:minmax(0,1fr)}
-.cards li.p{min-height:0}
-.how li:nth-child(even){padding-inline-start:9vw}
-footer .in{padding-bottom:210px}
-.peek{width:250px;top:210px;inset-inline-end:calc(50% - 125px)}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">דילוג לתוכן</a>
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-<defs>
-<path id="shape" d="M300 34C442 34 534 116 534 282 534 424 486 544 412 634 372 684 336 716 300 716 264 716 228 684 188 634 114 544 66 424 66 282 66 116 158 34 300 34Z"/>
-<clipPath id="cut"><use href="#shape"/></clipPath>
-<pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><circle cx="6" cy="6" r="3.6" fill="#ff4127"/></pattern>
-<linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop offset=".3" stop-color="#fff"/><stop offset="1" stop-color="#ffe3ee"/></linearGradient>
-<symbol id="face" viewBox="0 0 600 760" overflow="visible">
-  <!-- סרטים -->
-  <g fill="none" stroke-width="20">
-    <path d="M90 300C30 270-22 330 6 400 34 470-14 510 14 600" stroke="#f08fb6"/>
-    <path d="M90 300C10 300 30 390 44 440 60 500 26 540 44 640" stroke="#ffc1da"/>
-    <path d="M510 300C570 270 622 330 594 400 566 470 614 510 586 600" stroke="#f08fb6"/>
-    <path d="M510 300C590 300 570 390 556 440 540 500 574 540 556 640" stroke="#ffc1da"/>
-  </g>
-  <use href="#shape" transform="translate(16 20)" fill="#17080c"/>
-  <use href="#shape" fill="url(#skin)"/>
-  <g clip-path="url(#cut)">
-    <path d="M430 30C500 170 500 330 446 470 404 580 350 650 306 730H640V0Z" fill="#ffc1da" opacity=".62"/>
-    <path d="M300 34C158 34 66 116 66 282 66 330 72 376 83 420 84 300 96 190 172 118 214 78 262 58 330 52Z" fill="#fff"/>
-    <circle cx="160" cy="408" r="66" fill="url(#dots)"/><circle cx="440" cy="408" r="66" fill="url(#dots)"/>
-  </g>
-  <use href="#shape" fill="none" stroke="#17080c" stroke-width="7"/>
-  <!-- גבות -->
-  <path d="M116 226C142 168 206 152 264 196 208 176 160 186 116 226Z" fill="#17080c"/>
-  <path d="M484 226C458 168 394 152 336 196 392 176 440 186 484 226Z" fill="#17080c"/>
-  <!-- צללית -->
-  <path d="M112 292C130 222 214 206 262 296 220 256 160 256 112 292Z" fill="#ff7fb0"/>
-  <path d="M488 292C470 222 386 206 338 296 380 256 440 256 488 292Z" fill="#ff7fb0"/>
-  <!-- חורי עיניים וריסים -->
-  <path d="M96 276C118 276 134 262 158 256 200 246 240 268 262 308 226 326 164 328 130 304 118 296 108 286 96 276Z" fill="#17080c"/>
-  <path d="M504 276C482 276 466 262 442 256 400 246 360 268 338 308 374 326 436 328 470 304 482 296 492 286 504 276Z" fill="#17080c"/>
-  <g stroke="#17080c" stroke-width="8" stroke-linecap="round" fill="none">
-    <path d="M122 270Q100 258 92 238M146 260Q130 244 126 224M172 254Q164 238 166 220M200 254Q200 238 208 224"/>
-    <path d="M478 270Q500 258 508 238M454 260Q470 244 474 224M428 254Q436 238 434 220M400 254Q400 238 392 224"/>
-  </g>
-  <!-- אף -->
-  <path d="M322 300C318 350 330 384 344 414 340 434 322 436 308 440 326 410 318 360 322 300Z" fill="#f7a3c4"/>
-  <path d="M268 428Q276 442 290 436M332 428Q324 442 310 436" fill="none" stroke="#17080c" stroke-width="6" stroke-linecap="round"/>
-  <!-- שפתיים -->
-  <path d="M202 508C240 508 262 492 282 490 292 489 296 496 302 496 308 496 314 488 324 489 348 492 372 500 412 484 398 538 356 572 306 572 254 572 220 548 202 508Z" fill="#ff4127"/>
-  <path d="M202 508C250 522 280 522 304 524 340 526 380 514 412 484 384 528 344 536 304 536 262 536 228 528 202 508Z" fill="#17080c"/>
-  <path d="M262 552Q292 562 322 554" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none"/>
-</symbol>
-<!-- קשקושי טוש -->
-<g id="pen0" class="pen">
-  <path pathLength="1" style="--i:0" d="M300 462C338 444 372 484 420 462 452 446 466 414 456 384"/>
-  <path pathLength="1" style="--i:1" d="M304 474C344 462 380 496 426 474 454 458 470 426 458 390M306 484C346 474 372 498 412 484"/>
-  <path pathLength="1" style="--i:2" d="M298 460C262 446 226 486 180 462 150 446 134 412 146 380"/>
-  <path pathLength="1" style="--i:3" d="M296 474C258 464 222 498 174 474 146 458 130 424 144 388M294 485C256 474 230 498 190 484"/>
-  <path pathLength="1" style="--i:4" d="M276 594L326 598 280 610 322 618 284 628 318 638 290 650 312 660 298 690"/>
-</g>
-<g id="pen1" class="pen">
-  <path pathLength="1" style="--i:0" d="M86 232L282 236C286 300 262 346 190 346 112 346 88 300 86 232Z"/>
-  <path pathLength="1" style="--i:1" d="M100 250L130 320M118 246L166 336M142 246L196 338M168 246L224 330M194 246L246 318M220 246L262 296M246 246L272 274"/>
-  <path pathLength="1" style="--i:2" d="M282 252Q300 240 320 252"/>
-  <path pathLength="1" style="--i:3" d="M318 236L516 230C514 300 488 346 412 346 340 346 318 300 318 236Z"/>
-  <path pathLength="1" style="--i:4" d="M332 254L362 322M350 248L398 336M376 248L428 338M402 246L456 332M428 246L478 316M454 244L496 294M480 244L506 268"/>
-  <path pathLength="1" style="--i:5" d="M428 470L430 474"/>
-</g>
-<g id="pen2" class="pen">
-  <path pathLength="1" style="--i:0" d="M150 104C112 74 92 34 104-22 128 20 168 44 216 58"/>
-  <path pathLength="1" style="--i:1" d="M114 14L128 34M112 40L156 50M122 64L188 56M138 84L204 62"/>
-  <path pathLength="1" style="--i:2" d="M452 104C490 74 510 34 498-22 474 20 434 44 386 58"/>
-  <path pathLength="1" style="--i:3" d="M488 14L474 34M490 40L446 50M480 64L414 56M464 84L398 62"/>
-  <path pathLength="1" style="--i:4" d="M108 170L272 232M116 184L268 242"/>
-  <path pathLength="1" style="--i:5" d="M492 170L328 232M484 184L332 242"/>
-  <path pathLength="1" style="--i:6" d="M222 588L382 588 236 606 368 612 250 626 352 634 266 648 336 656 280 672 322 680 300 730"/>
-</g>
-</defs>
-</svg>
+<canvas id="water" aria-hidden="true"></canvas>
 
 <header>
-  <nav class="in" aria-label="ניווט">
-    <b>המניאקית</b>
-    <a href="#how">איך זה עובד?</a><a href="#what">מה התוצרים שלי?</a><a href="#faq">שאלות ותשובות</a><a class="go" href="#brief">שלחו לי בריף</a>
+  <video class="bg" autoplay muted loop playsinline poster="hero.webp" aria-hidden="true">
+    <source media="(max-width:1080px)" src="hero-m.mp4" type="video/mp4">
+    <source src="hero.mp4" type="video/mp4">
+  </video>
+  <nav aria-label="ניווט">
+    <a href="#how">איך זה עובד?</a><a href="#what">מה התוצרים שלי?</a><a href="#faq">שאלות ותשובות</a><a class="btn sm" href="#brief">שלחו לי בריף</a>
   </nav>
-  <div class="hero in">
-    <div>
-      <h1>שלום. אני המניאקית ואני עושה את הקריאייטיב הכי טוב שראיתם.</h1>
-      <a class="btn" href="#brief">שלחו לי בריף</a>
-    </div>
-    <button class="stage" id="stage" type="button" aria-label="להוריד את המסכה">
-      <svg class="m draw" data-z="0" viewBox="0 0 600 760" aria-hidden="true"><use href="#face" width="600" height="760"/><g class="pen" data-pen="pen0"></g></svg>
-      <svg class="m" data-z="1" viewBox="0 0 600 760" aria-hidden="true"><use href="#face" width="600" height="760"/><g class="pen" data-pen="pen1"></g></svg>
-      <svg class="m" data-z="2" viewBox="0 0 600 760" aria-hidden="true"><use href="#face" width="600" height="760"/><g class="pen" data-pen="pen2"></g></svg>
-    </button>
+  <div class="hello">
+    <svg class="logo big" viewBox="-4 -4 1160 234" role="img" aria-label="האנטיפתית"><path style="--i:0" d="M1031 181C1022 179 1019 173 1019 152C1018 134 1021 114 1025 106C1029 97 1038 92 1051 92C1065 92 1067 95 1064 109C1062 118 1063 126 1066 143C1070 161 1070 166 1064 172C1058 178 1050 181 1039 181C1035 181 1032 181 1031 181ZM1112 181C1106 179 1103 175 1102 166C1101 158 1102 149 1106 122C1111 93 1111 83 1107 74C1100 61 1086 59 1050 66C1026 70 1016 65 1016 46C1016 25 1028 5 1040 5C1043 4 1045 5 1047 8C1051 13 1056 13 1071 12C1108 8 1126 13 1137 31C1146 43 1148 56 1149 96C1149 112 1149 128 1150 134C1152 163 1152 167 1145 173C1138 179 1121 183 1112 181Z"/><path style="--i:1" d="M882 182C865 178 856 162 857 137C858 113 868 90 885 77L886 76L877 66C863 51 860 48 858 41C854 23 877 1 892 9C897 12 901 17 916 38C935 64 952 88 953 89C956 92 962 80 963 70C964 60 960 55 952 56C945 56 944 53 944 43C944 21 954 8 972 8C991 8 1003 22 1004 44C1005 68 994 92 974 106L970 109L984 123C1002 141 1004 145 1004 154C1003 171 985 186 973 182C966 179 964 177 938 141C915 109 905 95 904 95C904 95 903 95 902 96C895 103 894 122 901 131C903 134 906 135 910 135C914 135 915 136 916 139C917 142 917 155 916 161C912 177 898 185 882 182Z"/><path style="--i:1" class="st" d="M867 224C852 222 843 214 843 204C843 191 857 184 863 193C865 195 865 196 862 194C852 188 843 203 853 210C863 217 878 213 897 198C913 187 921 186 930 193L932 194L933 192C941 185 950 187 967 199C980 209 989 213 999 213C1007 213 1011 211 1013 206C1017 197 1007 189 1001 194C999 196 998 196 999 194C1001 188 1011 187 1016 193C1024 202 1020 215 1008 220C991 229 952 224 935 211L932 208L928 211C921 216 909 221 894 223C888 224 871 225 867 224Z"/><path style="--i:2" d="M766 182C755 179 756 146 767 134C772 127 786 126 805 129C807 130 807 129 806 122C803 112 803 107 803 91C803 73 803 72 798 67C795 64 791 63 783 62C772 62 770 60 769 48C768 28 775 14 787 10C796 6 814 9 823 16C837 25 841 39 839 65C838 83 838 95 840 105C844 129 845 137 844 147C843 164 838 174 831 178L828 179L808 179C787 179 782 179 773 182C770 182 767 183 767 183C767 183 767 183 766 182Z"/><path style="--i:3" d="M671 182C650 181 635 171 626 154C618 139 616 121 618 91C620 62 618 45 612 33C608 27 608 25 610 21C618 10 642 5 653 11C665 19 667 37 659 69C651 97 652 114 663 125C676 137 701 135 713 120C726 103 724 66 709 62C702 60 694 66 693 76C692 80 692 80 691 81C687 83 680 82 677 78C666 69 675 33 691 18C707 3 732 6 744 24C760 48 762 98 748 134C735 167 706 185 671 182Z"/><path style="--i:4" d="M562 122C554 120 553 116 556 104C560 87 560 73 556 66C553 62 551 60 545 60C542 60 539 59 539 59C533 56 534 34 539 23C549 4 581 3 593 21C606 40 604 87 589 109C582 119 571 124 562 122Z"/><path style="--i:5" d="M443 182C428 181 415 178 409 173C400 165 404 135 415 130C418 128 420 128 427 130C447 136 467 135 479 128C495 118 501 94 492 75C486 64 477 59 462 59C448 59 442 63 442 72C442 79 447 82 456 82C463 81 464 83 465 91C466 108 455 118 437 118C408 118 397 88 418 66C422 61 422 61 416 61C407 59 402 55 401 45C399 29 410 6 421 5C425 4 426 5 429 8C434 13 434 13 454 13C465 12 473 13 476 13C511 17 529 44 530 92C532 155 502 186 443 182Z"/><path style="--i:6" d="M257 182C239 178 230 161 235 141C238 129 243 124 249 128C256 131 265 130 266 125C267 124 266 120 265 113C261 92 263 78 272 69C274 66 274 66 268 67C256 69 248 66 245 58C236 42 250 5 265 4C269 4 269 4 272 7C274 9 276 11 277 11C280 13 291 13 303 12C348 8 368 15 379 35C386 49 387 59 388 97C388 116 389 127 389 138C391 162 391 167 384 173C374 182 353 184 346 177C340 172 340 157 345 126C352 89 351 76 343 68C336 62 327 60 311 62C304 63 303 63 302 66C297 76 297 87 303 109C307 123 307 128 307 137C308 159 298 174 280 181C274 182 262 183 257 182Z"/><path style="--i:7" d="M193 122C186 120 184 116 186 105C191 88 191 72 186 65C184 61 182 60 176 60C168 60 167 59 166 50C165 36 169 23 176 16C189 4 215 6 225 21C239 43 234 96 216 114C209 121 200 124 193 122Z"/><path style="--i:8" d="M32 182C20 182 11 176 7 168C2 156 4 136 11 128C14 126 15 126 20 128C26 131 34 130 36 126C37 124 37 122 35 112C32 97 32 91 35 81C36 77 40 71 42 69C44 67 44 66 42 66C20 71 10 62 12 41C15 15 33 -4 42 8C46 13 53 14 74 12C115 8 136 14 147 32C155 45 158 61 158 96C158 112 158 122 160 144C161 161 160 166 156 171C148 180 129 184 120 180C110 175 109 164 116 126C125 70 119 59 81 62C74 63 73 63 72 66C67 76 68 88 73 108C77 124 78 133 78 142C75 169 58 185 32 182Z"/></svg>
+    <h1>שלום. אני האנטיפתית ואני עושה את הקריאייטיב הכי טוב שראיתם.</h1>
+    <a class="btn" href="#brief">שלחו לי בריף</a>
   </div>
 </header>
 
 <main id="main">
-<section class="who"><div class="in">
-  <p>אני עושה קריאייטיב כבר שנים. כשכירה. כמנהלת קריאייטיב. כפרילאנסרית. למשרדי פרסום. ללקוחות גדולים. <em>כנראה שגם לכם.</em></p>
-</div></section>
+<section class="who"><div class="wave y" aria-hidden="true"><svg viewBox="0 0 2400 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 45C150 5 300 5 450 40S750 85 900 50 1100 10 1200 45 1500 5 1650 40 1950 85 2100 50 2300 10 2400 45V91H0Z"/></svg></div>
+  <p class="in"><span class="rv">אני עושה קריאייטיב כבר שנים.</span> <span class="rv">כשכירה.</span> <span class="rv">כמנהלת קריאייטיב.</span> <span class="rv">כפרילאנסרית.</span> <span class="rv">למשרדי פרסום.</span> <span class="rv">ללקוחות גדולים.</span> <em class="rv">כנראה שגם לכם.</em></p>
+</section>
 
-<section class="how" id="how"><div class="in">
-  <h2>איך זה עובד?</h2>
-  <ol>
-    <li><b>אתם</b> <span>שולחים לי בריף.</span></li>
-    <li><b>אני</b> <span>שולחת לכם הסכם. אני לא מנהלת עליו משא ומתן ולא מדברת עם הרכש.</span></li>
-    <li><b>אתם</b> <span>חותמים ומשלמים.</span></li>
-    <li><b>אני</b> <span>עושה לכם קריאייטיב. הכי טוב שיש. מכל הלב. בעצמי. כמו פעם.</span></li>
-  </ol>
-</div></section>
-
-<section class="what" id="what"><div class="in">
-  <h2>מה התוצרים שלי?</h2>
-  <ul class="cards">
-    <li class="p c0">
-      <svg id="cal" viewBox="0 0 420 170" preserveAspectRatio="xMaxYMid meet" aria-hidden="true"></svg>
-      <h3>גאנט סושיאל מדיה חודשי</h3>
-      <ul><li>4 סרטונים</li><li>4 פוסטים/קרוסלות</li><li>4 פעמים בחודש אפשר להגיד לי "תעלי את זה רגע לסטורי"</li></ul>
-      <a class="btn" href="#brief" data-p="p-gantt">שלחו לי בריף</a>
-    </li>
-    <li class="p c1">
-      <svg viewBox="0 0 420 170" preserveAspectRatio="xMaxYMid meet" aria-hidden="true">
-        <g fill="#ffc1da"><path d="M0 170V138H54V170ZM68 170V120H122V170ZM136 170V128H190V170ZM204 170V92H258V170ZM272 170V66H326V170Z"/></g>
-        <path d="M340 170V14H394V170Z" fill="#ff4127"/>
-        <path d="M8 112C70 78 110 104 160 88 220 66 250 60 292 34 320 16 340 4 366-14M330-14L368-16 362 20" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <h3>קמפיין מכר</h3>
-      <ul><li>4 סרטונים</li><li>4 פוסטים סטטיים</li><li>קמפיין לידים/מכירות</li><li>דשבורד מתעדכן</li><li>דוח סיכום חודשי</li></ul>
-      <a class="btn" href="#brief" data-p="p-sale">שלחו לי בריף</a>
-    </li>
-    <li class="p c2">
-      <svg viewBox="0 0 420 170" preserveAspectRatio="xMaxYMid meet" aria-hidden="true">
-        <g stroke="#17080c" stroke-width="7"><rect x="8" y="22" width="96" height="140" fill="#fff" transform="rotate(-7 56 92)"/><rect x="156" y="14" width="96" height="148" fill="#ff4127"/><rect x="306" y="22" width="96" height="140" fill="#fff" transform="rotate(6 354 92)"/></g>
-        <path d="M186 58L230 88 186 118Z" fill="#17080c"/>
-        <path d="M148 96C130 58 160-10 214 0 270 10 282 60 270 116 258 168 196 190 162 160 146 146 142 120 146 84" fill="none" stroke="#17080c" stroke-width="8" stroke-linecap="round"/>
-      </svg>
-      <h3>סרטון דיגיטל</h3>
-      <ul><li>3 כיווני קריאייטיב לבחירה</li><li>כתיבת תסריט לסרטון שנבחר</li><li>הפקת הסרטון ב-AI או עם UGC</li></ul>
-      <a class="btn" href="#brief" data-p="p-video">שלחו לי בריף</a>
-    </li>
-    <li class="p c3">
-      <svg viewBox="0 0 420 170" preserveAspectRatio="xMaxYMid meet" aria-hidden="true">
-        <path d="M14 150C30 20 90 0 92 74 94 150 40 150 60 84 84 10 160 4 158 82 156 154 104 148 128 84 156 12 226 2 222 82 218 154 170 146 194 82 222 14 290 4 286 84 284 128 296 146 318 120L400 28M352 26L404 24 398 78" fill="none" stroke="#17080c" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <h3>בריף חופשי</h3>
-      <p style="font-size:21px;margin-bottom:28px">הכי כיף. תאתגרו אותי. נעשה ביחד מהלכים מוטרפים.</p>
-      <a class="btn" href="#brief" data-p="p-free">שלחו לי בריף</a>
-    </li>
-  </ul>
-</div></section>
-
-<section class="work" id="work"><div class="in">
-  <h2>תיק עבודות</h2>
-  <div class="sheets">
-    <svg style="--r:3deg" viewBox="0 -30 600 800" aria-hidden="true"><use href="#pen0"/></svg>
-    <svg style="--r:-2deg" viewBox="0 -30 600 800" aria-hidden="true"><use href="#pen1"/></svg>
-    <svg style="--r:4deg" viewBox="0 -60 600 800" aria-hidden="true"><use href="#pen2"/></svg>
-    <p><span>-בעבודה-</span></p>
+<section class="how" id="how">
+  <div class="wave low" aria-hidden="true"><svg viewBox="0 0 2400 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 45C150 5 300 5 450 40S750 85 900 50 1100 10 1200 45 1500 5 1650 40 1950 85 2100 50 2300 10 2400 45V-1H0Z"/></svg></div><div class="in">
+  <div>
+    <h2>איך זה עובד?</h2>
+    <ol>
+      <li class="rv"><b>אתם</b><span>שולחים לי בריף.</span></li>
+      <li class="rv me"><b>אני</b><span>שולחת לכם הסכם. אני לא מנהלת עליו משא ומתן ולא מדברת עם הרכש.</span></li>
+      <li class="rv"><b>אתם</b><span>חותמים ומשלמים.</span></li>
+      <li class="rv me"><b>אני</b><span>עושה לכם קריאייטיב. הכי טוב שיש. מכל הלב. בעצמי. כמו פעם.</span></li>
+    </ol>
   </div>
+  <div class="hand" id="hand"><img src="hand.webp" width="661" height="1300" alt="יד בחלוק מגבת רטוב מרימה הסכם מתוך המים"></div>
 </div></section>
+
+<section class="what" id="what"><div class="wave w" aria-hidden="true"><svg viewBox="0 0 2400 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 45C150 5 300 5 450 40S750 85 900 50 1100 10 1200 45 1500 5 1650 40 1950 85 2100 50 2300 10 2400 45V91H0Z"/></svg></div>
+  <div class="in"><h2>מה התוצרים שלי?</h2><ul class="cards">
+<li class="card k0"><img src="gantt.webp" width="1400" height="1050" loading="lazy" alt="מבט מלמעלה על בריכה עם מסלולי שחייה, ובהם מזרנים מתנפחים שמסודרים כמו גאנט"><div><h3>גאנט סושיאל מדיה חודשי</h3><ul><li>4 סרטונים</li><li>4 פוסטים/קרוסלות</li><li>4 פעמים בחודש אפשר להגיד לי "תעלי את זה רגע לסטורי"</li></ul><a class="btn" href="#brief" data-p="p-gantt">שלחו לי בריף</a></div></li>
+<li class="card k1"><img src="sale.webp" width="1400" height="1050" loading="lazy" alt="האנטיפתית דולה מטבעות זהב מהבריכה עם רשת ניקוי"><div><h3>קמפיין מכר</h3><ul><li>4 סרטונים</li><li>4 פוסטים סטטיים</li><li>קמפיין לידים/מכירות</li><li>דשבורד מתעדכן</li><li>דוח סיכום חודשי</li></ul><a class="btn" href="#brief" data-p="p-sale">שלחו לי בריף</a></div></li>
+<li class="card k2"><img src="video.webp" width="1400" height="1050" loading="lazy" alt="האנטיפתית מצלמת ברווז גומי במצלמת קולנוע שצפה על גלגל ים"><div><h3>סרטון דיגיטל</h3><ul><li>3 כיווני קריאייטיב לבחירה</li><li>כתיבת תסריט לסרטון שנבחר</li><li>הפקת הסרטון ב-AI או עם UGC</li></ul><a class="btn" href="#brief" data-p="p-video">שלחו לי בריף</a></div></li>
+</ul></div>
+</section>
+
+<section class="jump">
+  <video id="jump" muted playsinline preload="auto" poster="free.webp" aria-label="האנטיפתית קופצת פצצה לבריכה, ודפים עפים סביבה"><source src="jump.mp4" type="video/mp4"></video>
+  <div class="in"><div class="txt"><h3>בריף חופשי</h3><p>הכי כיף. תאתגרו אותי. נעשה ביחד מהלכים מוטרפים.</p><a class="btn" href="#brief" data-p="p-free">שלחו לי בריף</a></div></div>
+</section>
+
+<section class="work" id="work">
+  <img src="sign.webp" width="2000" height="1125" loading="lazy" alt="שלט רצפה צהוב על קרקעית הבריכה, ועליו כתוב: בעבודה">
+  <h2 class="in">תיק עבודות</h2>
+</section>
 
 <section class="brief" id="brief"><div class="in">
   <h2>שלחו לי בריף&gt;&gt;</h2>
@@ -312,33 +90,37 @@ footer .in{padding-bottom:210px}
 <section class="faq" id="faq"><div class="in">
   <h2>שאלות ותשובות</h2>
   <dl>
-    <div><dt>מי את/ה?</dt><dd>למה זה רלוונטי?</dd></div>
-    <div><dt>כי איך אני אדע אם את טובה?</dt><dd>אם אהבת את האתר ואת העבודות, כנראה שאנחנו באותו ראש. תמיד אפשר להתחיל מפרויקט קטן ומקסימום לחתוך. אחרי כל כך הרבה שנים בתעשייה המסריחה הזאת כבר אין לי רגשות.</dd></div>
-    <div><dt>ואם לא אהבתי את הקריאייטיב?</dt><dd>בחוזה מוגדרים סבבי תיקונים ותנאי ביטול לכל שלב, כמו בכל עבודה מול כל משרד שפגשתם פיזית ואתם שונאים את כל מה שהוא שולח לכם.</dd></div>
-    <div><dt>מי עושה את הקריאייטיב?</dt><dd>את הרעיונות והכתיבה אני עושה בעצמי. בלי AI, בלי לזרוק עבודה לשכירים בלי כישרון. ניהול לקוח ב-AI. ניהול קמפיינים ב-AI. עיצובים וסרטונים ב-AI. הכל ברמה מקצועית שאני חותמת עליה.</dd></div>
-    <div><dt>איך מתבצעת התקשורת?</dt><dd>במיילים בלבד.</dd></div>
-    <div><dt>ואם יש לי משהו ארוך להגיד לך?</dt><dd>תקליטו הקלטה ארוכה למיוז ותגידו לו לסכם לי את זה למייל.</dd></div>
-    <div><dt>ואם נמאס לי מהיחס המזעזע?</dt><dd>ניתן לעצור את השירות בכל שלב.</dd></div>
-    <div><dt>ואיך את מתכננת להרוויח כסף ככה?</dt><dd>עשיתי מספיק כסף והשקעתי אותו נכון. עכשיו בא לי לעשות קריאייטיב לכיף עם אנשים שאני אוהבת.</dd></div>
-    <div><dt>ולקוחות שאת לא אוהבת?</dt><dd>זורקת אותם במייל לפי תנאי החוזה.</dd></div>
-    <div><dt>מה יש בחוזה הזה?</dt><dd>חוזה פשוט, שקוף וברור. מחיר. כמות תוצרים. סבבי תיקונים. פיצוי שאני נותנת על איחור בזמנים. כל עוד שני הצדדים מגיעים עם רצון טוב אין שום סיבה בעולם שמשהו רע יקרה. אני מגיעה עם רצון טוב.</dd></div>
-    <div><dt>אפשר לתבוע אותך על הפרת חוזה?</dt><dd>בטח. אני בנאדם אמיתי ואזרחית מדינת ישראל. החוזה מתבצע מול חברה בע"מ וניתן לתבוע אותה בבית משפט כמו כל ישות. אבל באמת שאין סיבה שזה יקרה.</dd></div>
-    <div><dt>את מוציאה חשבוניות?</dt><dd>ניסיון יפה, מס הכנסה.</dd></div>
-    <div><dt>יאללה יודעת מה? גידלתי זוג ביצים. איך מתחילים?</dt><dd>גוללים למעלה עד הטופס, או <a href="#brief">לוחצים פה</a> וקופצים ישר לשם.</dd></div>
+    <div class="rv"><dt>מי את/ה?</dt><dd>למה זה רלוונטי?</dd></div>
+    <div class="rv"><dt>כי איך אני אדע אם את טובה?</dt><dd>אם אהבת את האתר ואת העבודות, כנראה שאנחנו באותו ראש. תמיד אפשר להתחיל מפרויקט קטן ומקסימום לחתוך. אחרי כל כך הרבה שנים בתעשייה המסריחה הזאת כבר אין לי רגשות.</dd></div>
+    <div class="rv"><dt>ואם לא אהבתי את הקריאייטיב?</dt><dd>בחוזה מוגדרים סבבי תיקונים ותנאי ביטול לכל שלב, כמו בכל עבודה מול כל משרד שפגשתם פיזית ואתם שונאים את כל מה שהוא שולח לכם.</dd></div>
+    <div class="rv"><dt>מי עושה את הקריאייטיב?</dt><dd>את הרעיונות והכתיבה אני עושה בעצמי. בלי AI, בלי לזרוק עבודה לשכירים בלי כישרון. ניהול לקוח ב-AI. ניהול קמפיינים ב-AI. עיצובים וסרטונים ב-AI. הכל ברמה מקצועית שאני חותמת עליה.</dd></div>
+    <div class="rv"><dt>איך מתבצעת התקשורת?</dt><dd>במיילים בלבד.</dd></div>
+    <div class="rv"><dt>ואם יש לי משהו ארוך להגיד לך?</dt><dd>תקליטו הקלטה ארוכה למיוז ותגידו לו לסכם לי את זה למייל.</dd></div>
+    <div class="rv"><dt>ואם נמאס לי מהיחס המזעזע?</dt><dd>ניתן לעצור את השירות בכל שלב.</dd></div>
+    <div class="rv"><dt>ואיך את מתכננת להרוויח כסף ככה?</dt><dd>עשיתי מספיק כסף והשקעתי אותו נכון. עכשיו בא לי לעשות קריאייטיב לכיף עם אנשים שאני אוהבת.</dd></div>
+    <div class="rv"><dt>ולקוחות שאת לא אוהבת?</dt><dd>זורקת אותם במייל לפי תנאי החוזה.</dd></div>
+    <div class="rv"><dt>כמה זה עולה?</dt><dd>מקבלים מחיר אחרי הבריף.</dd></div>
+    <div class="rv"><dt>מה יש בחוזה הזה?</dt><dd>חוזה פשוט, שקוף וברור. מחיר. כמות תוצרים. סבבי תיקונים. פיצוי שאני נותנת על איחור בזמנים. כל עוד שני הצדדים מגיעים עם רצון טוב אין שום סיבה בעולם שמשהו רע יקרה. אני מגיעה עם רצון טוב.</dd></div>
+    <div class="rv"><dt>אפשר לתבוע אותך על הפרת חוזה?</dt><dd>בטח. אני בנאדם אמיתי ואזרחית מדינת ישראל. החוזה מתבצע מול חברה בע"מ וניתן לתבוע אותה בבית משפט כמו כל ישות. אבל באמת שאין סיבה שזה יקרה.</dd></div>
+    <div class="rv"><dt>את מוציאה חשבוניות?</dt><dd>ניסיון יפה, מס הכנסה.</dd></div>
+    <div class="rv"><dt>יאללה יודעת מה? גידלתי זוג ביצים. איך מתחילים?</dt><dd>גוללים למעלה עד הטופס, או <a href="#brief">לוחצים פה</a> וקופצים ישר לשם.</dd></div>
   </dl>
 </div></section>
 </main>
 
-<footer><div class="in">
-  <svg class="peek" viewBox="0 0 600 760" aria-hidden="true"><use href="#face" width="600" height="760"/><use href="#pen0"/></svg>
-  <strong>המניאקית</strong>
-  <button class="l" type="button" data-d="d-acc">הצהרת נגישות</button>
-  <button class="l" type="button" data-d="d-priv">הצהרת פרטיות</button>
-</div></footer>
+<footer>
+  <video class="bg" autoplay muted loop playsinline poster="floor.webp" aria-hidden="true"><source src="floor.mp4" type="video/mp4"></video>
+  <div class="in">
+    <svg class="logo " viewBox="-4 -4 1160 234" role="img" aria-label="האנטיפתית"><path style="--i:0" d="M1031 181C1022 179 1019 173 1019 152C1018 134 1021 114 1025 106C1029 97 1038 92 1051 92C1065 92 1067 95 1064 109C1062 118 1063 126 1066 143C1070 161 1070 166 1064 172C1058 178 1050 181 1039 181C1035 181 1032 181 1031 181ZM1112 181C1106 179 1103 175 1102 166C1101 158 1102 149 1106 122C1111 93 1111 83 1107 74C1100 61 1086 59 1050 66C1026 70 1016 65 1016 46C1016 25 1028 5 1040 5C1043 4 1045 5 1047 8C1051 13 1056 13 1071 12C1108 8 1126 13 1137 31C1146 43 1148 56 1149 96C1149 112 1149 128 1150 134C1152 163 1152 167 1145 173C1138 179 1121 183 1112 181Z"/><path style="--i:1" d="M882 182C865 178 856 162 857 137C858 113 868 90 885 77L886 76L877 66C863 51 860 48 858 41C854 23 877 1 892 9C897 12 901 17 916 38C935 64 952 88 953 89C956 92 962 80 963 70C964 60 960 55 952 56C945 56 944 53 944 43C944 21 954 8 972 8C991 8 1003 22 1004 44C1005 68 994 92 974 106L970 109L984 123C1002 141 1004 145 1004 154C1003 171 985 186 973 182C966 179 964 177 938 141C915 109 905 95 904 95C904 95 903 95 902 96C895 103 894 122 901 131C903 134 906 135 910 135C914 135 915 136 916 139C917 142 917 155 916 161C912 177 898 185 882 182Z"/><path style="--i:1" class="st" d="M867 224C852 222 843 214 843 204C843 191 857 184 863 193C865 195 865 196 862 194C852 188 843 203 853 210C863 217 878 213 897 198C913 187 921 186 930 193L932 194L933 192C941 185 950 187 967 199C980 209 989 213 999 213C1007 213 1011 211 1013 206C1017 197 1007 189 1001 194C999 196 998 196 999 194C1001 188 1011 187 1016 193C1024 202 1020 215 1008 220C991 229 952 224 935 211L932 208L928 211C921 216 909 221 894 223C888 224 871 225 867 224Z"/><path style="--i:2" d="M766 182C755 179 756 146 767 134C772 127 786 126 805 129C807 130 807 129 806 122C803 112 803 107 803 91C803 73 803 72 798 67C795 64 791 63 783 62C772 62 770 60 769 48C768 28 775 14 787 10C796 6 814 9 823 16C837 25 841 39 839 65C838 83 838 95 840 105C844 129 845 137 844 147C843 164 838 174 831 178L828 179L808 179C787 179 782 179 773 182C770 182 767 183 767 183C767 183 767 183 766 182Z"/><path style="--i:3" d="M671 182C650 181 635 171 626 154C618 139 616 121 618 91C620 62 618 45 612 33C608 27 608 25 610 21C618 10 642 5 653 11C665 19 667 37 659 69C651 97 652 114 663 125C676 137 701 135 713 120C726 103 724 66 709 62C702 60 694 66 693 76C692 80 692 80 691 81C687 83 680 82 677 78C666 69 675 33 691 18C707 3 732 6 744 24C760 48 762 98 748 134C735 167 706 185 671 182Z"/><path style="--i:4" d="M562 122C554 120 553 116 556 104C560 87 560 73 556 66C553 62 551 60 545 60C542 60 539 59 539 59C533 56 534 34 539 23C549 4 581 3 593 21C606 40 604 87 589 109C582 119 571 124 562 122Z"/><path style="--i:5" d="M443 182C428 181 415 178 409 173C400 165 404 135 415 130C418 128 420 128 427 130C447 136 467 135 479 128C495 118 501 94 492 75C486 64 477 59 462 59C448 59 442 63 442 72C442 79 447 82 456 82C463 81 464 83 465 91C466 108 455 118 437 118C408 118 397 88 418 66C422 61 422 61 416 61C407 59 402 55 401 45C399 29 410 6 421 5C425 4 426 5 429 8C434 13 434 13 454 13C465 12 473 13 476 13C511 17 529 44 530 92C532 155 502 186 443 182Z"/><path style="--i:6" d="M257 182C239 178 230 161 235 141C238 129 243 124 249 128C256 131 265 130 266 125C267 124 266 120 265 113C261 92 263 78 272 69C274 66 274 66 268 67C256 69 248 66 245 58C236 42 250 5 265 4C269 4 269 4 272 7C274 9 276 11 277 11C280 13 291 13 303 12C348 8 368 15 379 35C386 49 387 59 388 97C388 116 389 127 389 138C391 162 391 167 384 173C374 182 353 184 346 177C340 172 340 157 345 126C352 89 351 76 343 68C336 62 327 60 311 62C304 63 303 63 302 66C297 76 297 87 303 109C307 123 307 128 307 137C308 159 298 174 280 181C274 182 262 183 257 182Z"/><path style="--i:7" d="M193 122C186 120 184 116 186 105C191 88 191 72 186 65C184 61 182 60 176 60C168 60 167 59 166 50C165 36 169 23 176 16C189 4 215 6 225 21C239 43 234 96 216 114C209 121 200 124 193 122Z"/><path style="--i:8" d="M32 182C20 182 11 176 7 168C2 156 4 136 11 128C14 126 15 126 20 128C26 131 34 130 36 126C37 124 37 122 35 112C32 97 32 91 35 81C36 77 40 71 42 69C44 67 44 66 42 66C20 71 10 62 12 41C15 15 33 -4 42 8C46 13 53 14 74 12C115 8 136 14 147 32C155 45 158 61 158 96C158 112 158 122 160 144C161 161 160 166 156 171C148 180 129 184 120 180C110 175 109 164 116 126C125 70 119 59 81 62C74 63 73 63 72 66C67 76 68 88 73 108C77 124 78 133 78 142C75 169 58 185 32 182Z"/></svg>
+    <p><button class="l" type="button" data-d="d-acc">הצהרת נגישות</button> <button class="l" type="button" data-d="d-priv">הצהרת פרטיות</button></p>
+  </div>
+</footer>
+<div id="bub" aria-hidden="true"></div>
+<button id="still" type="button" aria-pressed="false" aria-label="עצירת התנועה"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pa" d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/><path class="pl" d="M8 5l11 7-11 7z"/></svg></button>
 
 <dialog id="d-acc" aria-labelledby="t-acc">
   <h2 id="t-acc">הצהרת נגישות</h2>
-  <p>האתר נבנה כך שאפשר להשתמש בו במקלדת ובקורא מסך: מבנה כותרות מסודר, שדות עם תוויות, סימון ברור של המיקום במקלדת וקישור דילוג לתוכן. האנימציות נעצרות כשבמכשיר מוגדרת הפחתת תנועה, ואפשר להגדיל את הטקסט בדפדפן.</p>
+  <p>האתר נבנה כך שאפשר להשתמש בו במקלדת ובקורא מסך: מבנה כותרות מסודר, שדות עם תוויות, סימון ברור של המיקום במקלדת וקישור דילוג לתוכן. האנימציות נעצרות כשבמכשיר מוגדרת הפחתת תנועה, כפתור בפינת המסך עוצר ומפעיל את הווידאו והתנועה, ואפשר להגדיל את הטקסט בדפדפן.</p>
   <p>נתקלתם במשהו שלא נגיש? כתבו למייל <mark>[להשלים: מייל]</mark> עם תיאור הבעיה והדפדפן שלכם.</p>
   <p>תאריך עדכון: <mark>[להשלים: תאריך]</mark></p>
   <form method="dialog" style="display:block"><button class="btn">סגירה</button></form>
@@ -352,73 +134,8 @@ footer .in{padding-bottom:210px}
   <form method="dialog" style="display:block"><button class="btn">סגירה</button></form>
 </dialog>
 
-<script>
-{
-  // כתובת שמקבלת את הטופס (למשל Formspree או פונקציה בשרת). כל עוד היא ריקה, שום דבר לא נשלח.
-  const ENDPOINT = '';
-  const $ = id => document.getElementById(id);
 
-  for (const g of document.querySelectorAll('[data-pen]')) g.innerHTML = $(g.dataset.pen).innerHTML;
-
-  // מתחת לכל מסכה יש עוד מסכה
-  const stage = $('stage');
-  let busy = false;
-  stage.onclick = () => {
-    if (busy) return;
-    busy = true;
-    const all = [...stage.children], top = all.find(m => m.dataset.z === '0');
-    top.classList.remove('draw');
-    top.classList.add('off');
-    for (const m of all) if (m !== top) {
-      m.dataset.z = m.dataset.z - 1;
-      if (m.dataset.z === '0') m.classList.add('draw');
-    }
-    setTimeout(() => {
-      top.style.transition = 'none';
-      top.dataset.z = 2;
-      top.classList.remove('off');
-      top.getBoundingClientRect();
-      top.style.transition = '';
-      busy = false;
-    }, 620);
-  };
-
-  // לוח חודש: 4 סרטונים, 4 פוסטים, 4 סטורי
-  let cal = '';
-  for (let i = 0; i < 28; i++) {
-    const c = i % 7, x = 360 - c * 60, y = Math.floor(i / 7) * 43;
-    const box = f => `<rect x="${x}" y="${y}" width="54" height="37" fill="${f}"/>`;
-    cal += c === 1 ? box('#17080c') + `<path d="M${x + 20} ${y + 9}l17 9.5-17 9.5z" fill="#fff"/>`
-      : c === 3 ? box('#fff') + `<path d="M${x + 6} ${y + 31}l13-17 10 11 7-7 12 13z" fill="#17080c"/>`
-      : c === 5 ? box('#ffc1da') + `<circle cx="${x + 27}" cy="${y + 18.5}" r="10" fill="none" stroke="#17080c" stroke-width="5"/>`
-      : box('#e02c14');
-  }
-  $('cal').innerHTML = cal;
-
-  for (const a of document.querySelectorAll('[data-p]')) a.addEventListener('click', () => $(a.dataset.p).click());
-  for (const b of document.querySelectorAll('[data-d]')) b.onclick = () => $(b.dataset.d).showModal();
-
-  const form = $('form'), msg = $('msg');
-  form.onsubmit = async e => {
-    e.preventDefault();
-    const bad = [...form.elements].find(f => f.willValidate && !f.checkValidity());
-    for (const f of form.elements) f.removeAttribute('aria-invalid');
-    if (bad) {
-      bad.setAttribute('aria-invalid', 'true');
-      msg.textContent = { 'f-name': 'חסר שם.', 'f-mail': 'חסר מייל תקין. בלי מייל אין איך לחזור אליכם.', 'f-brief': 'חסר בריף.' }[bad.id];
-      return bad.focus();
-    }
-    if (!ENDPOINT) return msg.textContent = 'הטופס עוד לא מחובר למייל. הבריף לא נשלח.';
-    msg.textContent = 'שולח...';
-    try {
-      const r = await fetch(ENDPOINT, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
-      if (!r.ok) throw r.status;
-      form.reset();
-      msg.textContent = 'הבריף אצלי. ההסכם יגיע אליכם במייל.';
-    } catch { msg.textContent = 'הבריף לא נשלח. נסו שוב.'; }
-  };
-}
-</script>
+<script src="site.js"></script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>

@@ -38,7 +38,7 @@
   /* ---------- תנועה ---------- */
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const root = document.documentElement, still = $('still'), jump = $('jump');
-  const loops = [...document.querySelectorAll('video.bg')];
+  const loops = [...document.querySelectorAll('video[loop]')];
   let moving = !reduce.matches, raf = 0;
 
   // סרטון רץ רק כשהוא על המסך

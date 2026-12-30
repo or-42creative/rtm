@@ -2,27 +2,37 @@
   // כתובת שמקבלת את הטופס (למשל Formspree או פונקציה בשרת). כל עוד היא ריקה, שום דבר לא נשלח.
   const ENDPOINT = '';
   const $ = id => document.getElementById(id);
-  for (const a of document.querySelectorAll('[data-p]')) a.addEventListener('click', () => $(a.dataset.p).click());
+  for (const a of document.querySelectorAll('[data-p]')) a.addEventListener('click', () => { $('m-brief').click(); $(a.dataset.p).click(); });
   for (const b of document.querySelectorAll('[data-d]')) b.onclick = () => $(b.dataset.d).showModal();
 
   const form = $('form'), msg = $('msg');
+  const mode = () => {
+    const quote = $('m-quote').checked;
+    $('l-brief').textContent = quote ? 'מה לתמחר?' : 'הבריף';
+    $('w-file').hidden = $('f-file').disabled = quote;
+    $('w-nda').hidden = $('f-nda').disabled = !quote;
+    msg.textContent = '';
+  };
+  $('m-brief').onchange = $('m-quote').onchange = mode;
+  form.onreset = () => setTimeout(mode);
+  mode();
   form.onsubmit = async e => {
     e.preventDefault();
     const bad = [...form.elements].find(f => f.willValidate && !f.checkValidity());
     for (const f of form.elements) f.removeAttribute('aria-invalid');
     if (bad) {
       bad.setAttribute('aria-invalid', 'true');
-      msg.textContent = { 'f-name': 'חסר שם.', 'f-mail': 'חסר מייל תקין. בלי מייל אין איך לחזור אליכם.', 'f-brief': 'חסר בריף.' }[bad.id];
+      msg.textContent = { 'f-name': 'חסר שם.', 'f-tel': 'חסר טלפון תקין.', 'f-brand': 'חסר מותג.', 'f-role': 'חסר תפקיד.', 'f-mail': 'חסר מייל תקין. בלי מייל אין איך לחזור אליכם.', 'f-brief': $('m-quote').checked ? 'חסר מה לתמחר.' : 'חסר בריף.' }[bad.id];
       return bad.focus();
     }
-    if (!ENDPOINT) return msg.textContent = 'הטופס עוד לא מחובר למייל. הבריף לא נשלח.';
+    if (!ENDPOINT) return msg.textContent = 'הטופס עוד לא מחובר למייל. שום דבר לא נשלח.';
     msg.textContent = 'שולח...';
     try {
       const r = await fetch(ENDPOINT, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
       if (!r.ok) throw r.status;
       form.reset();
-      msg.textContent = 'הבריף אצלי. ההסכם יגיע אליכם במייל.';
-    } catch { msg.textContent = 'הבריף לא נשלח. נסו שוב.'; }
+      setTimeout(() => { msg.textContent = 'קיבלתי. תוך יום עסקים תקבלו הצעה מפורטת לחתימה ולינק לתשלום.'; }, 20);
+    } catch { msg.textContent = 'לא נשלח. נסו שוב.'; }
   };
 
   /* ---------- תנועה ---------- */
